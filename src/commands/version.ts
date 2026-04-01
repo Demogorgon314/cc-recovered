@@ -1,11 +1,10 @@
 import type { Command, LocalCommandCall } from '../types/command.js'
+import { getDisplayVersionWithBuildTime } from '../utils/displayVersion.js'
 
 const call: LocalCommandCall = async () => {
   return {
     type: 'text',
-    value: MACRO.BUILD_TIME
-      ? `${MACRO.VERSION} (built ${MACRO.BUILD_TIME})`
-      : MACRO.VERSION,
+    value: getDisplayVersionWithBuildTime(),
   }
 }
 

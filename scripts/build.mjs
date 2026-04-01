@@ -12,6 +12,7 @@ const outDir = path.join(projectRoot, 'dist');
 const sourceRoots = ['src', 'vendor'];
 const codeExtensions = ['.ts', '.tsx', '.js', '.jsx', '.mjs', '.cjs'];
 const rawTextExtensions = ['.md', '.txt'];
+const buildUserType = process.env.USER_TYPE || 'ant';
 const macroDefinition = JSON.stringify({
   VERSION: '2.1.88',
   PACKAGE_URL: '@anthropic-ai/claude-code',
@@ -74,7 +75,8 @@ for (const sourceFile of sourceFiles) {
     target: 'node18',
     loader: getEsbuildLoader(sourceRel),
     define: {
-      MACRO: macroDefinition
+      MACRO: macroDefinition,
+      'process.env.USER_TYPE': JSON.stringify(buildUserType)
     },
     jsx: 'automatic',
     charset: 'utf8',
