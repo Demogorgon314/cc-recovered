@@ -1,3 +1,5 @@
+export const PRODUCT_NAME = 'Claude Customized'
+
 export function getDisplayVersion(version: string = MACRO.VERSION): string {
   return process.env.USER_TYPE === 'ant' ? `${version} (ant)` : version
 }

@@ -1,14 +1,14 @@
 {
-  "name": "claude-code-2.1.88-recovered",
+  "name": "claude-code-customized",
   "version": "2.1.88",
   "private": true,
-  "description": "Recovered source rebuild for @anthropic-ai/claude-code 2.1.88 generated from cli.js.map.",
+  "description": "Customized Claude Code 2.1.88 rebuild generated from recovered sources.",
   "type": "module",
   "engines": {
     "node": ">=18.0.0"
   },
   "bin": {
-    "claude-recovered": "dist/cli.js"
+    "claude-customized": "dist/cli.js"
   },
   "files": [
     "dist"

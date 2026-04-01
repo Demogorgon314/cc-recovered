@@ -15,7 +15,7 @@ const rawTextExtensions = ['.md', '.txt'];
 const buildUserType = process.env.USER_TYPE || 'ant';
 const macroDefinition = JSON.stringify({
   VERSION: '2.1.88',
-  PACKAGE_URL: '@anthropic-ai/claude-code',
+  PACKAGE_URL: 'claude-code-customized',
   README_URL: 'https://code.claude.com/docs/en/overview',
   FEEDBACK_CHANNEL: 'https://github.com/anthropics/claude-code/issues',
   BUILD_TIME: '2026-03-30T21:59:52Z',
